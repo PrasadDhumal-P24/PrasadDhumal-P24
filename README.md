@@ -6,19 +6,6 @@
 🤖 Exploring AI Integration  
 🚀 Building Real-World Projects
 
----
-
-## 👨‍💻 About Me
-
-I'm a Computer Science student focused on becoming a
-Full-Stack Developer.
-
-Currently learning and building with JavaScript, React,
-DSA and AI integrations.
-
-I enjoy turning ideas into practical web applications
-and continuously improving my problem-solving skills.
-
 
 <table>
 <tr>
