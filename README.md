@@ -1,33 +1,42 @@
 # Hi, I'm Prasad Dhumal 👋
 
-B.Sc. Computer Science student (expected 2027) building practical web applications with React, Node.js, Express and AI API integrations.
+**B.Sc. Computer Science Student (2027) | Developer Intern | React, Node.js & AI-Powered Web Applications**
 
-- Interested in React / Frontend and Full-Stack Developer Intern opportunities.
-- Building projects through implementation, debugging and continuous learning.
-- Strengthening data structures, problem-solving and backend fundamentals.
+I build practical web applications and enjoy working across frontend interfaces, backend APIs, database integration and debugging. I am strengthening my full-stack development and problem-solving skills through hands-on projects.
+
+- 🎯 Interested in React / Frontend, Full-Stack and AI Application Developer Intern roles
+- 🧩 Focused on JavaScript, React, Node.js, Express and databases
+- 🛠️ Learning by building, testing, debugging and improving projects
 
 ## Featured Projects
 
 ### AI Fitness Tracker
+
 A responsive fitness application with workout and nutrition tracking and AI-assisted features.
 
 **Tech:** React · JavaScript · Node.js · Express · PostgreSQL · AI integration
 
-- [Live Demo](https://ai-fitness-trackerr.vercel.app/)
-- [Source Code](https://github.com/PrasadDhumal-P24/ai-fitness-tracker)
+[Live Demo](https://ai-fitness-trackerr.vercel.app/) · [Source Code](https://github.com/PrasadDhumal-P24/ai-fitness-tracker)
+
+![AI Fitness Tracker preview](./assets/ai-fitness-tracker.png)
 
 ### AI Market Research Assistant
-A market research workspace for stock discovery, historical market data, company overview, technical indicators, research watchlists and paper trading.
+
+A market research workspace for stock discovery, historical market data, company information, technical analysis, research watchlists and paper trading with virtual funds.
 
 **Tech:** React · Vite · Node.js · Express · Alpha Vantage API
 
-- [Live Demo](https://ai-market-research-assistant-fronte.vercel.app/)
-- [Source Code](https://github.com/PrasadDhumal-P24/ai-market-research-assistant)
+[Live Demo](https://ai-market-research-assistant-fronte.vercel.app/) · [Source Code](https://github.com/PrasadDhumal-P24/ai-market-research-assistant)
+
+_Screenshot asset pending upload; the live demo and source links are available above._
 
 ### Campus Career Hub — In Development
-A full-stack opportunity platform for students and fresh graduates. The repository is public; it is not deployed yet.
 
-- [View Repository](https://github.com/PrasadDhumal-P24/campus-career-hub)
+A full-stack opportunity platform for students and fresh graduates, designed to help users explore internships, jobs and part-time roles.
+
+**Tech:** React · Node.js · Express · MongoDB
+
+[View Repository](https://github.com/PrasadDhumal-P24/campus-career-hub)
 
 ## Technical Skills
 
