@@ -28,7 +28,9 @@ A market research workspace for stock discovery, historical market data, company
 
 [Live Demo](https://ai-market-research-assistant-fronte.vercel.app/) · [Source Code](https://github.com/PrasadDhumal-P24/ai-market-research-assistant)
 
-_Screenshot asset pending upload; the live demo and source links are available above._
+![AI Market Research Assistant dashboard](./assets/ai-market-research-assistant.png)
+
+<sub>Dashboard preview · React, Vite, Node.js, Express and Alpha Vantage</sub>
 
 ### Campus Career Hub — In Development
 
